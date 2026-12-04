@@ -2,6 +2,8 @@
 
 RadiaSense is a chest X-ray screening demo. It says whether an image looks normal or abnormal and shows a heatmap of the area that affected the result.
 
+live demo:https://radiasense-nqdtyrjyu6hybvfh8e2lu3.streamlit.app/
+
 **This is a student project, not a medical device. Do not use it for any health decision.**
 
 ## What it does
